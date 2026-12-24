@@ -10,7 +10,7 @@ Every key above is something I made or wrote about, and each one opens a small t
 
 **Open source**
 
-| | |
+| Project | What it does |
 |---|---|
 | [agent-fabric](https://github.com/jroell/agent-fabric) | One copy of your rules and skills, linked into every coding agent you use |
 | [spend-guard](https://github.com/jroell/spend-guard) | Stops a public AI demo at a daily dollar limit you choose |
